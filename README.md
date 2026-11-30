@@ -70,3 +70,10 @@ Evaluation: tested on unseen layouts at multiple difficulty levels
 ## Part of
 
 [Agentic AI Architecture — Johns Hopkins University](https://github.com/kayvonsalari)
+
+## How to run
+
+The code is in `RL_Warehouse_Navigation.ipynb`.
+
+- The notebook was written for Google Colab (it installs its own packages in the first cells); open it there or in Jupyter and run the cells top to bottom.
+- No API keys and no data files are needed. Training runs locally with Gymnasium and Stable-Baselines3.
